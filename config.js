@@ -1,0 +1,1 @@
+window.SARA_CONFIG={url:"https://gwdiyyxokvmbtgrgdtqv.supabase.co",chave:"sb_publishable_wVc-9_DfQCAPw_A_ci-VdA_J9bhdHAn",siteUrl:"https://salaodasara.vercel.app"};
